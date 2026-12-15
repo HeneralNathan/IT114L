@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nathan Palaganas - Portfolio</title>
+</head>
+<body>
+
+<section id="home">
+    <h1>Nathan M. Palaganas</h1>
+    <h2>Computer Science Student</h2>
+ 
+    <p>
+    Hello, Everyone! I am Nathan, an aspiring Software Developer.
+    I am passionate about programming, studying defferent types of programming language
+    and creating solutions that could help or make people's daily living easier.
+
+    </p>
+    <img src="index.html/Media.jpg"
+     alt="Profile picture of Nathan Palaganas"
+     height="200">
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+ 
+    <p>
+        I am currently taking a degree in Computer Science at Mapua Malayan Colleges Laguna.
+        I enjoy learning new trends, programming languages, and real life world solution techniques.
+    </p>
+ 
+    <h3>Education</h3>
+    <ul>
+        <li>BS Computer Science - Mapua Malayan Colleges Laguna</li>
+        <li>Senior High School - Mapua Malayan Colleges Laguna</li>
+        <li>Junior High School - Don Bosco College</li>
+    </ul>
+ 
+    <h3>Personal Interests</h3>
+    <ul>
+        <li>Programming</li>
+        <li>Running</li>
+        <li>Playing Sports</li>
+        <li>Learning to cook different cuisines</li>
+    </ul>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    
+    <h3>Programming Languages</h3>
+    <ul>
+        <li>Python</li>
+        <li>C#</li>
+        <li>C++</li>
+    </ul>
+    
+    <h3>Web Development</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    
+    <h3>Kingdom 64</h3>
+    
+    <p>
+        A retro chess-themed RPG built in Python that blends classic 8-bit
+        aesthetics with strategic turn-based combat. Players choose their
+        hero class, customize their abilities, and battle across the different
+        stages.
+    </p>
+    
+    <p>Technologies Used:</p>
+    <ul>
+        <li>Python</li>
+    </ul>
+    
+    <a href="https://github.com/HeneralNathan/project">
+        View Project
+    </a>
+
+    <h3>Ming Ming and the Three pages</h3>
+
+    <p>
+    A turn-based word game inspired by bookworm.
+    </p>
+
+
+    <a href="https://github.com/HeneralNathan/project">
+        View Project
+    </a>
+</section>
+
+<section id="experience">
+    <h2>Experience and Achievements</h2>
+    
+    <h3>Academic Achievements</h3>
+    <ul>
+        <li>Consistent academic awardee - With Honors (Senior High School)</li>
+        <li>Dean's List Awardee</li>
+    </ul>
+    
+    <h3>Organizations</h3>
+    <ul>
+        <li>Member - Junior Philippine Computer Society - Mapua MCL Chapter</li>
+    </ul>
+</section>
+
+<section id="Certifications">
+    <h2>Certifications and Training</h2>
+ 
+    <h3>C++: Non-Linear Data Structures</h3>
+ 
+    <p>Issued by: Codio (Coursera)</p>
+    <p>Year: 2026</p>
+ 
+    <a href="https://coursera.org/share/7ea7a5982f9665cfc26d67337b433fb2">
+        View Certificate
+    </a>
+
+    <h3>C++: Linear Data Structures and Trees</h3>
+
+    <p>Issued by: Codio (Coursera)</p>
+    <p>Year: 2026</p>
+
+    <a href="https://coursera.org/share/9eac44d2298b57b7220b31ce4d51bc49">
+        View Certificate
+    </a>
+
+    <h3>C++: Algorithms</h3>
+
+    <p>Issued by: Codio (Coursera)</p>
+    <p>Year: 2026</p>
+
+    <a href="https://coursera.org/share/9d9e1c7cb7ff0084f52e8aa1b7ee9f58">
+    View Certificate
+    </a>
+
+    <h3>C++: Data Structures and Algorithms</h3>
+
+    <p>Issued by: Codio (Coursera)</p>
+    <p>Year: 2026</p>
+
+    <a href="https://coursera.org/share/cb8d9a94747733569c16341defe410b7">
+        View Certificate
+    </a>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    
+    <p>
+        Email:
+        <a href="gmail:nathanpalaganas@gmail.com">
+            nathanpalaganas@gmail.com
+        </a>
+    </p>
+    
+    <p>
+        GitHub:
+        <a href="https://github.com/HeneralNathan">
+            Visit My GitHub
+        </a>
+    </p>
+    
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/nathan-palaganas">
+            Visit My LinkedIn
+        </a>
+    </p>
+</section>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<footer>
+    <p>&copy; 2026 Nathan Palaganas. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
